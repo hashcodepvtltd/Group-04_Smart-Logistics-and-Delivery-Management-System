@@ -1,0 +1,519 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1120" width="100%" height="100%" style="background:#0c1017; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1017"/>
+      <stop offset="50%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0c1017"/>
+    </linearGradient>
+
+    <linearGradient id="userGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5efff"/>
+      <stop offset="100%" stop-color="#e2d4f8"/>
+    </linearGradient>
+
+    <linearGradient id="clientGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#edf6ff"/>
+      <stop offset="100%" stop-color="#d3e7fa"/>
+    </linearGradient>
+
+    <linearGradient id="gatewayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+
+    <linearGradient id="keycloakGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#1e0538"/>
+    </linearGradient>
+
+    <linearGradient id="rabbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+
+    <!-- Card Background Gradient -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2232"/>
+      <stop offset="100%" stop-color="#131926"/>
+    </linearGradient>
+
+    <!-- Database Cylinder Top Gradient -->
+    <linearGradient id="dbTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+
+    <!-- Filters & Shadows -->
+    <filter id="glowGreen" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#10b981" flood-opacity="0.25"/>
+    </filter>
+    <filter id="glowPurple" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#a855f7" flood-opacity="0.3"/>
+    </filter>
+    <filter id="glowOrange" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#ea580c" flood-opacity="0.3"/>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <!-- Marker Arrowheads -->
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c084fc"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb923c"/>
+    </marker>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1500" height="1120" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle grid dots -->
+  <g opacity="0.08">
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#94a3b8"/>
+    </pattern>
+    <rect width="1500" height="1120" fill="url(#grid)"/>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- TOP HEADER / BANNER -->
+  <!-- ========================================== -->
+  <text x="50" y="42" fill="#ffffff" font-size="20" font-weight="800" letter-spacing="-0.5">LOGIFLOW SMART LOGISTICS</text>
+  <text x="360" y="42" fill="#38bdf8" font-size="14" font-weight="600">Enterprise Distributed Architecture &amp; Service Mesh Topology</text>
+  <text x="1450" y="42" fill="#64748b" font-size="12" font-weight="500" text-anchor="end">Group-04 Monorepo (Spring Boot 3 + Keycloak + RabbitMQ + React 18)</text>
+  <line x1="50" y1="55" x2="1450" y2="55" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- ========================================== -->
+  <!-- TIER 1: USER ROLES / ACTORS -->
+  <!-- ========================================== -->
+  <g transform="translate(560, 75)" filter="url(#cardShadow)">
+    <rect width="380" height="52" rx="14" fill="url(#userGrad)" stroke="#c4b5fd" stroke-width="1.5"/>
+    <g transform="translate(24, 15)">
+      <!-- Users Icon -->
+      <path d="M12 6a3 3 0 10-6 0 3 3 0 006 0zM4 14a4 4 0 018 0H4zM18 7a2.5 2.5 0 10-5 0 2.5 2.5 0 005 0zM13 14a3.5 3.5 0 017 0h-7z" fill="#581c87"/>
+    </g>
+    <text x="65" y="32" fill="#3b0764" font-size="13.5" font-weight="700">Customer / Admin / Driver / Logistics Staff</text>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- TIER 2: CLIENT LAYER & KEYCLOAK IAM -->
+  <!-- ========================================== -->
+
+  <!-- Keycloak IAM Card (Left) -->
+  <g transform="translate(100, 155)" filter="url(#glowPurple)">
+    <rect width="330" height="74" rx="12" fill="url(#keycloakGrad)" stroke="#a855f7" stroke-width="1.8"/>
+    <!-- Key / Shield Icon -->
+    <g transform="translate(20, 20)">
+      <circle cx="16" cy="16" r="16" fill="#581c87"/>
+      <path d="M12 11a5 5 0 019 3c0 2-1.3 3.7-3 4.5V23l-3-2v-2.5A5 5 0 0112 11zm5 3a2 2 0 10-4 0 2 2 0 004 0z" fill="#e9d5ff"/>
+    </g>
+    <text x="68" y="35" fill="#ffffff" font-size="13.5" font-weight="700">Keycloak IAM Server</text>
+    <text x="68" y="52" fill="#c084fc" font-size="11" font-weight="600">:8090</text>
+    <text x="110" y="52" fill="#e9d5ff" font-size="9.5">Realm: logiflow</text>
+    <text x="68" y="66" fill="#a855f7" font-size="8.5" font-weight="500">OIDC • OAuth2 PKCE • RS256 JWKS</text>
+  </g>
+
+  <!-- Web Client (Center) -->
+  <g transform="translate(560, 155)" filter="url(#cardShadow)">
+    <rect width="380" height="74" rx="12" fill="url(#clientGrad)" stroke="#93c5fd" stroke-width="1.8"/>
+    <!-- Monitor / Mobile Icon -->
+    <g transform="translate(24, 22)">
+      <rect x="0" y="2" width="22" height="15" rx="2" fill="#1e3a8a"/>
+      <path d="M8 21h6m-3-4v4" stroke="#1e3a8a" stroke-width="2" stroke-linecap="round"/>
+      <rect x="25" y="6" width="10" height="18" rx="2" fill="#1e40af"/>
+    </g>
+    <text x="75" y="37" fill="#0f172a" font-size="14" font-weight="700">Web Client (React 18 SPA + Vite)</text>
+    <text x="75" y="54" fill="#0284c7" font-size="11" font-weight="600">:5178</text>
+    <text x="120" y="54" fill="#334155" font-size="9.5">TypeScript • TanStack Query • Tailwind CSS</text>
+    <text x="75" y="67" fill="#0369a1" font-size="8.5" font-weight="500">Live Architecture Telemetry Stream • Axios Interceptor</text>
+  </g>
+
+  <!-- Arrows: User to Client & Keycloak -->
+  <path d="M 750,127 L 750,153" stroke="#93c5fd" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  
+  <!-- User to Keycloak (Authenticate / Access) -->
+  <path d="M 560,101 L 265,101 L 265,153" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-dasharray="4" marker-end="url(#arrowPurple)"/>
+  <text x="360" y="93" fill="#d8b4fe" font-size="10" font-weight="600">Authenticate / Login (OIDC)</text>
+
+  <!-- Keycloak to Client (Access Token / RS256 JWT) -->
+  <path d="M 430,192 L 558,192" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrowPurple)"/>
+  <text x="495" y="184" fill="#e9d5ff" font-size="9" font-weight="600" text-anchor="middle">JWT Token (Bearer)</text>
+
+  <!-- ========================================== -->
+  <!-- TIER 3: API GATEWAY LAYER -->
+  <!-- ========================================== -->
+  <g transform="translate(480, 260)" filter="url(#glowGreen)">
+    <rect width="540" height="74" rx="12" fill="url(#gatewayGrad)" stroke="#10b981" stroke-width="2"/>
+    <!-- Gateway Server Icon -->
+    <g transform="translate(24, 18)">
+      <rect x="0" y="0" width="36" height="38" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+      <line x1="6" y1="9" x2="30" y2="9" stroke="#6ee7b7" stroke-width="2"/>
+      <line x1="6" y1="19" x2="30" y2="19" stroke="#6ee7b7" stroke-width="2"/>
+      <line x1="6" y1="29" x2="30" y2="29" stroke="#6ee7b7" stroke-width="2"/>
+      <circle cx="28" cy="9" r="1.5" fill="#10b981"/>
+      <circle cx="28" cy="19" r="1.5" fill="#10b981"/>
+      <circle cx="28" cy="29" r="1.5" fill="#10b981"/>
+    </g>
+    <text x="75" y="34" fill="#ffffff" font-size="15" font-weight="700">API Gateway: Spring Cloud Gateway</text>
+    <text x="75" y="52" fill="#34d399" font-size="12" font-weight="700">:8080</text>
+    <text x="130" y="52" fill="#a7f3d0" font-size="10">Non-blocking Reactive Netty • Spring WebFlux Engine</text>
+    <text x="75" y="67" fill="#6ee7b7" font-size="9">Global CORS Deduplication • RS256 JWT Verification • Path Predicate Routing</text>
+  </g>
+
+  <!-- Arrow: Web Client to Gateway -->
+  <path d="M 750,229 L 750,258" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- Keycloak to Gateway (Public Key JWKS verification) -->
+  <path d="M 265,229 L 265,297 L 478,297" fill="none" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="3" marker-end="url(#arrowPurple)"/>
+  <text x="330" y="289" fill="#d8b4fe" font-size="9" font-weight="500">Cached JWKS Key Verification</text>
+
+  <!-- ========================================== -->
+  <!-- TIER 4: SUBGRAPH LAYER (SPRING BOOT FLEET) -->
+  <!-- ========================================== -->
+  <g transform="translate(40, 360)">
+    <!-- Subgraph Dashed Outer Boundary -->
+    <rect width="1420" height="715" rx="16" fill="#101521" stroke="#2c3749" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="25" y="26" fill="#94a3b8" font-size="11" font-weight="700" letter-spacing="1">SUBGRAPH LAYER</text>
+    <text x="160" y="26" fill="#38bdf8" font-size="11" font-weight="600">— Spring Boot 3.2 Microservices Platform (Java 17 LTS)</text>
+    
+    <!-- Legend Badge on Right -->
+    <g transform="translate(980, 10)">
+      <rect width="415" height="26" rx="6" fill="#1e293b"/>
+      <circle cx="15" cy="13" r="4" fill="#38bdf8"/>
+      <text x="25" y="17" fill="#cbd5e1" font-size="9">REST API (Sync)</text>
+      
+      <circle cx="125" cy="13" r="4" fill="#ea580c"/>
+      <text x="135" y="17" fill="#cbd5e1" font-size="9">RabbitMQ Event (Async)</text>
+      
+      <circle cx="275" cy="13" r="4" fill="#a855f7"/>
+      <text x="285" y="17" fill="#cbd5e1" font-size="9">OIDC / JWT Claims</text>
+    </g>
+
+    <!-- ========================================== -->
+    <!-- ROW 1: CATALOG, INGESTION & ORDERS -->
+    <!-- ========================================== -->
+
+    <!-- 1. Customer Service -->
+    <g transform="translate(30, 48)" filter="url(#cardShadow)">
+      <rect width="250" height="84" rx="10" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1.5"/>
+      <circle cx="28" cy="30" r="14" fill="#0c4a6e"/>
+      <path d="M24 26a3 3 0 10-6 0 3 3 0 006 0zM18 34a4 4 0 018 0h-8zM31 27a2 2 0 10-4 0 2 2 0 004 0zM27 34a3 3 0 016 0h-6z" fill="#38bdf8"/>
+      <text x="50" y="28" fill="#ffffff" font-size="13" font-weight="700">Customer Service</text>
+      <text x="50" y="44" fill="#38bdf8" font-size="11" font-weight="700">:8081</text>
+      <text x="90" y="44" fill="#94a3b8" font-size="9.5">logiflow_customer</text>
+      <text x="16" y="66" fill="#94a3b8" font-size="8.5">Profiles • Accounts • Addresses</text>
+      <text x="16" y="77" fill="#64748b" font-size="8">GET /api/customers • POST /api/customers</text>
+    </g>
+
+    <!-- 2. Product Service -->
+    <g transform="translate(310, 48)" filter="url(#cardShadow)">
+      <rect width="250" height="84" rx="10" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1.5"/>
+      <circle cx="28" cy="30" r="14" fill="#0c4a6e"/>
+      <!-- Box Icon -->
+      <path d="M28 20l-8 4v8l8 4 8-4v-8l-8-4zm-7 5.2l6.5 3.3v6.3L21 31.5v-6.3zm8 9.6v-6.3l6.5-3.3v6.3L29 34.8z" fill="#38bdf8"/>
+      <text x="50" y="28" fill="#ffffff" font-size="13" font-weight="700">Product Service</text>
+      <text x="50" y="44" fill="#38bdf8" font-size="11" font-weight="700">:8082</text>
+      <text x="90" y="44" fill="#94a3b8" font-size="9.5">logiflow_product</text>
+      <text x="16" y="66" fill="#94a3b8" font-size="8.5">SKU Catalog • Pricing • Categories</text>
+      <text x="16" y="77" fill="#64748b" font-size="8">GET /api/products • POST /api/products</text>
+    </g>
+
+    <!-- 3. Inventory Service -->
+    <g transform="translate(590, 48)" filter="url(#cardShadow)">
+      <rect width="250" height="84" rx="10" fill="url(#cardGrad)" stroke="#10b981" stroke-width="1.8"/>
+      <circle cx="28" cy="30" r="14" fill="#064e3b"/>
+      <!-- Warehouse Rack Icon -->
+      <path d="M20 22h16v3H20zm0 6h16v3H20zm0 6h16v3H20zM18 20h2v19h-2zm18 0h2v19h-2z" fill="#34d399"/>
+      <text x="50" y="28" fill="#ffffff" font-size="13" font-weight="700">Inventory Service</text>
+      <text x="50" y="44" fill="#34d399" font-size="11" font-weight="700">:8083</text>
+      <text x="90" y="44" fill="#94a3b8" font-size="9.5">logiflow_inventory</text>
+      <text x="16" y="66" fill="#94a3b8" font-size="8.5">Multi-Warehouse Stock • Reservations</text>
+      <text x="16" y="77" fill="#34d399" font-size="8" font-weight="600">GET /api/inventory/check • POST /reserve</text>
+    </g>
+
+    <!-- 4. Order Service -->
+    <g transform="translate(870, 48)" filter="url(#cardShadow)">
+      <rect width="250" height="84" rx="10" fill="url(#cardGrad)" stroke="#f59e0b" stroke-width="2"/>
+      <circle cx="28" cy="30" r="14" fill="#78350f"/>
+      <!-- Cart Icon -->
+      <path d="M20 22h3l2.5 8h10.5l2-6H25m-2 11a1.5 1.5 0 100 3 1.5 1.5 0 000-3zm10 0a1.5 1.5 0 100 3 1.5 1.5 0 000-3z" fill="#fbbf24"/>
+      <text x="50" y="28" fill="#ffffff" font-size="13" font-weight="700">Order Service</text>
+      <text x="50" y="44" fill="#fbbf24" font-size="11" font-weight="700">:8084</text>
+      <text x="90" y="44" fill="#94a3b8" font-size="9.5">logiflow_order</text>
+      <text x="16" y="66" fill="#94a3b8" font-size="8.5">Order Placement • Saga Orchestrator</text>
+      <text x="16" y="77" fill="#f59e0b" font-size="8" font-weight="600">POST /api/orders • Emits order.created</text>
+    </g>
+
+    <!-- 5. Warehouse Service -->
+    <g transform="translate(1145, 48)" filter="url(#cardShadow)">
+      <rect width="245" height="84" rx="10" fill="url(#cardGrad)" stroke="#a855f7" stroke-width="1.8"/>
+      <circle cx="28" cy="30" r="14" fill="#581c87"/>
+      <!-- Building / Dock Icon -->
+      <path d="M20 20h16v18H20zm4 4h3v4h-3zm5 0h3v4h-3zm-5 6h3v4h-3zm5 0h3v4h-3z" fill="#c084fc"/>
+      <text x="50" y="28" fill="#ffffff" font-size="13" font-weight="700">Warehouse Service</text>
+      <text x="50" y="44" fill="#c084fc" font-size="11" font-weight="700">:8085</text>
+      <text x="90" y="44" fill="#94a3b8" font-size="9.5">logiflow_warehouse</text>
+      <text x="16" y="66" fill="#94a3b8" font-size="8.5">Zones • Pick &amp; Pack • Fulfillment</text>
+      <text x="16" y="77" fill="#c084fc" font-size="8" font-weight="600">Consumes order.created • Dispatches</text>
+    </g>
+
+    <!-- Connectors for Row 1 -->
+    <!-- Order Service to Inventory Service (Bidirectional Stock Check / Atomic Reserve) -->
+    <path d="M 870,80 L 842,80" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <path d="M 840,95 L 868,95" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    <text x="855" y="74" fill="#6ee7b7" font-size="7.5" font-weight="700" text-anchor="middle">Stock Check / Reserve</text>
+    <text x="855" y="107" fill="#38bdf8" font-size="7" text-anchor="middle">HTTP Sync</text>
+
+    <!-- Gateway to Row 1 Services -->
+    <!-- Arrow from Gateway to Row 1 is implied via Gateway routing bus -->
+
+    <!-- ========================================== -->
+    <!-- CENTRAL MESSAGE BUS: RABBITMQ TOPIC EXCHANGE -->
+    <!-- ========================================== -->
+    <g transform="translate(30, 160)" filter="url(#glowOrange)">
+      <rect width="1360" height="74" rx="12" fill="url(#rabbitGrad)" stroke="#ea580c" stroke-width="2"/>
+      <!-- RabbitMQ Bunny Icon -->
+      <g transform="translate(24, 18)">
+        <circle cx="18" cy="18" r="18" fill="#7c2d12"/>
+        <path d="M12 28h12v-3h-3v-4c0-2-1-3-3-3s-3 1-3 3v4h-3v3zm4-12V7c0-2 2-3 3-3s3 1 3 3v9h-6z" fill="#ffedd5"/>
+      </g>
+      <text x="75" y="32" fill="#ffffff" font-size="14.5" font-weight="800">RabbitMQ Message Broker (AMQP 0-9-1)</text>
+      <text x="75" y="50" fill="#fed7aa" font-size="11.5" font-weight="700">:5672</text>
+      <text x="120" y="50" fill="#fdba74" font-size="10">Topic Exchange: "logiflow.exchange" • Management UI: :15672</text>
+      <text x="75" y="65" fill="#fed7aa" font-size="8.5">Asynchronous Saga Event Choreography • Durable Queues • Zero Message Loss</text>
+
+      <!-- Event Topic Pills inside RabbitMQ -->
+      <g transform="translate(680, 18)">
+        <rect width="145" height="38" rx="6" fill="#9a3412" stroke="#ea580c"/>
+        <text x="72" y="18" fill="#ffedd5" font-size="9" font-weight="700" text-anchor="middle">order.created</text>
+        <text x="72" y="31" fill="#fed7aa" font-size="7.5" text-anchor="middle">Order -> Bill, WH, Notif</text>
+      </g>
+      <g transform="translate(840, 18)">
+        <rect width="155" height="38" rx="6" fill="#9a3412" stroke="#ea580c"/>
+        <text x="77" y="18" fill="#ffedd5" font-size="9" font-weight="700" text-anchor="middle">order.dispatched</text>
+        <text x="77" y="31" fill="#fed7aa" font-size="7.5" text-anchor="middle">WH -> Delivery, Notif</text>
+      </g>
+      <g transform="translate(1010, 18)">
+        <rect width="170" height="38" rx="6" fill="#9a3412" stroke="#ea580c"/>
+        <text x="85" y="18" fill="#ffedd5" font-size="9" font-weight="700" text-anchor="middle">delivery.status.updated</text>
+        <text x="85" y="31" fill="#fed7aa" font-size="7.5" text-anchor="middle">Delivery -> Tracking, Notif</text>
+      </g>
+      <g transform="translate(1195, 18)">
+        <rect width="145" height="38" rx="6" fill="#9a3412" stroke="#ea580c"/>
+        <text x="72" y="18" fill="#ffedd5" font-size="9" font-weight="700" text-anchor="middle">payment.completed</text>
+        <text x="72" y="31" fill="#fed7aa" font-size="7.5" text-anchor="middle">Billing -> Notification</text>
+      </g>
+    </g>
+
+    <!-- Connectors: Order Service & Warehouse Service to RabbitMQ -->
+    <!-- Order Service Publishes order.created -->
+    <path d="M 995,132 L 995,158" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <text x="1000" y="148" fill="#fbbf24" font-size="8" font-weight="700">Publishes order.created</text>
+
+    <!-- Warehouse Service Consumes & Publishes -->
+    <path d="M 1250,158 L 1250,134" stroke="#a855f7" stroke-width="2" stroke-dasharray="3" marker-end="url(#arrowPurple)"/>
+    <text x="1255" y="148" fill="#c084fc" font-size="8" font-weight="600">Consumes order.created</text>
+    <path d="M 1280,132 L 1280,158" stroke="#ea580c" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <text x="1285" y="148" fill="#fdba74" font-size="8" font-weight="600">Emits order.dispatched</text>
+
+    <!-- ========================================== -->
+    <!-- ROW 2: DISPATCH, TRACKING, BILLING & NOTIFICATIONS -->
+    <!-- ========================================== -->
+
+    <!-- 6. Delivery Service -->
+    <g transform="translate(30, 265)" filter="url(#cardShadow)">
+      <rect width="210" height="84" rx="10" fill="url(#cardGrad)" stroke="#3b82f6" stroke-width="1.8"/>
+      <circle cx="26" cy="28" r="13" fill="#1e3a8a"/>
+      <!-- Van Icon -->
+      <path d="M18 24h9v6h-9zm11 2h4l3 4v4h-7v-4zm-9 8a2 2 0 100 4 2 2 0 000-4zm13 0a2 2 0 100 4 2 2 0 000-4z" fill="#60a5fa"/>
+      <text x="46" y="27" fill="#ffffff" font-size="12.5" font-weight="700">Delivery Service</text>
+      <text x="46" y="42" fill="#60a5fa" font-size="10.5" font-weight="700">:8086</text>
+      <text x="85" y="42" fill="#94a3b8" font-size="9">logiflow_delivery</text>
+      <text x="14" y="64" fill="#94a3b8" font-size="8.5">Driver Assignments • Dispatch</text>
+      <text x="14" y="76" fill="#60a5fa" font-size="8" font-weight="600">Consumes order.dispatched</text>
+    </g>
+
+    <!-- 7. Tracking Service -->
+    <g transform="translate(260, 265)" filter="url(#cardShadow)">
+      <rect width="210" height="84" rx="10" fill="url(#cardGrad)" stroke="#14b8a6" stroke-width="1.8"/>
+      <circle cx="26" cy="28" r="13" fill="#134e4a"/>
+      <!-- Satellite / GPS Pin Icon -->
+      <path d="M26 19a4 4 0 014 4c0 3-4 8-4 8s-4-5-4-8a4 4 0 014-4zm0 3a1.5 1.5 0 100 3 1.5 1.5 0 000-3z" fill="#2dd4bf"/>
+      <text x="46" y="27" fill="#ffffff" font-size="12.5" font-weight="700">Tracking Service</text>
+      <text x="46" y="42" fill="#2dd4bf" font-size="10.5" font-weight="700">:8087</text>
+      <text x="85" y="42" fill="#94a3b8" font-size="9">logiflow_tracking</text>
+      <text x="14" y="64" fill="#94a3b8" font-size="8.5">GPS Checkpoints • Telemetry</text>
+      <text x="14" y="76" fill="#2dd4bf" font-size="8" font-weight="600">GET /api/tracking/{code}</text>
+    </g>
+
+    <!-- 8. Billing Service (formerly Payment Service) -->
+    <g transform="translate(490, 265)" filter="url(#cardShadow)">
+      <rect width="215" height="84" rx="10" fill="url(#cardGrad)" stroke="#10b981" stroke-width="1.8"/>
+      <circle cx="26" cy="28" r="13" fill="#064e3b"/>
+      <!-- Credit Card / Invoice Icon -->
+      <path d="M17 21h18v14H17zm2 3v2h14v-2zm0 6v3h5v-3z" fill="#34d399"/>
+      <text x="46" y="27" fill="#ffffff" font-size="12.5" font-weight="700">Billing Service</text>
+      <text x="46" y="42" fill="#34d399" font-size="10.5" font-weight="700">:8088</text>
+      <text x="85" y="42" fill="#94a3b8" font-size="9">logiflow_billing</text>
+      <text x="14" y="64" fill="#94a3b8" font-size="8.5">Invoices • Tax • Receipts</text>
+      <text x="14" y="76" fill="#34d399" font-size="8" font-weight="600">Consumes order.created</text>
+    </g>
+
+    <!-- 9. Notification Service -->
+    <g transform="translate(725, 265)" filter="url(#cardShadow)">
+      <rect width="215" height="84" rx="10" fill="url(#cardGrad)" stroke="#f43f5e" stroke-width="1.8"/>
+      <circle cx="26" cy="28" r="13" fill="#881337"/>
+      <!-- Bell Icon -->
+      <path d="M26 19a5 5 0 00-5 5v5l-2 2v1h14v-1l-2-2v-5a5 5 0 00-5-5zm-2 14a2 2 0 004 0h-4z" fill="#fb7185"/>
+      <text x="46" y="27" fill="#ffffff" font-size="12.5" font-weight="700">Notification Service</text>
+      <text x="46" y="42" fill="#fb7185" font-size="10.5" font-weight="700">:8089</text>
+      <text x="85" y="42" fill="#94a3b8" font-size="9">logiflow_notif</text>
+      <text x="14" y="64" fill="#94a3b8" font-size="8.5">Customer Email • SMS • Push</text>
+      <text x="14" y="76" fill="#fb7185" font-size="8" font-weight="600">Fan-out Consumer on all events</text>
+    </g>
+
+    <!-- 10. Route Service -->
+    <g transform="translate(960, 265)" filter="url(#cardShadow)">
+      <rect width="210" height="84" rx="10" fill="url(#cardGrad)" stroke="#6366f1" stroke-width="1.8"/>
+      <circle cx="26" cy="28" r="13" fill="#312e81"/>
+      <!-- Compass / Route Icon -->
+      <path d="M26 19l6 4-6 12-6-4 6-12zm0 3l-3 7 5 3-2-10z" fill="#818cf8"/>
+      <text x="46" y="27" fill="#ffffff" font-size="12.5" font-weight="700">Route Service</text>
+      <text x="46" y="42" fill="#818cf8" font-size="10.5" font-weight="700">:8091</text>
+      <text x="85" y="42" fill="#94a3b8" font-size="9">logiflow_route</text>
+      <text x="14" y="64" fill="#94a3b8" font-size="8.5">Optimal Transit Paths • ETA</text>
+      <text x="14" y="76" fill="#818cf8" font-size="8">GET /api/routes • Waypoints</text>
+    </g>
+
+    <!-- 11. Fleet Service -->
+    <g transform="translate(1190, 265)" filter="url(#cardShadow)">
+      <rect width="200" height="84" rx="10" fill="url(#cardGrad)" stroke="#d946ef" stroke-width="1.8"/>
+      <circle cx="26" cy="28" r="13" fill="#701a75"/>
+      <!-- Truck Icon -->
+      <path d="M18 22h10v8h-10zm11 3h5l3 5v2h-8v-2zm-9 7a2 2 0 100 4 2 2 0 000-4zm14 0a2 2 0 100 4 2 2 0 000-4z" fill="#f0abfc"/>
+      <text x="46" y="27" fill="#ffffff" font-size="12.5" font-weight="700">Fleet Service</text>
+      <text x="46" y="42" fill="#f0abfc" font-size="10.5" font-weight="700">:8092</text>
+      <text x="85" y="42" fill="#94a3b8" font-size="9">logiflow_fleet</text>
+      <text x="14" y="64" fill="#94a3b8" font-size="8.5">Vehicles • Fuel • Maintenance</text>
+      <text x="14" y="76" fill="#f0abfc" font-size="8">GET /api/fleet/vehicles</text>
+    </g>
+
+    <!-- Connectors: RabbitMQ to Row 2 Services -->
+    <!-- RabbitMQ to Delivery Service -->
+    <path d="M 135,234 L 135,263" stroke="#ea580c" stroke-width="2" stroke-dasharray="3" marker-end="url(#arrowOrange)"/>
+    <text x="140" y="252" fill="#fdba74" font-size="7.5" font-weight="600">order.dispatched</text>
+
+    <!-- RabbitMQ to Tracking Service -->
+    <path d="M 365,234 L 365,263" stroke="#ea580c" stroke-width="2" stroke-dasharray="3" marker-end="url(#arrowOrange)"/>
+    <text x="370" y="252" fill="#fdba74" font-size="7.5" font-weight="600">delivery.status</text>
+
+    <!-- RabbitMQ to Billing Service -->
+    <path d="M 595,234 L 595,263" stroke="#ea580c" stroke-width="2" stroke-dasharray="3" marker-end="url(#arrowOrange)"/>
+    <text x="600" y="252" fill="#fdba74" font-size="7.5" font-weight="600">order.created</text>
+
+    <!-- RabbitMQ to Notification Service -->
+    <path d="M 830,234 L 830,263" stroke="#ea580c" stroke-width="2" stroke-dasharray="3" marker-end="url(#arrowOrange)"/>
+    <text x="835" y="252" fill="#fdba74" font-size="7.5" font-weight="600">All domain events</text>
+
+    <!-- ========================================== -->
+    <!-- ROW 3: DATABASE-PER-SERVICE (MYSQL 8.0) -->
+    <!-- ========================================== -->
+    <g transform="translate(0, 395)">
+      <!-- MySQL Engine Container -->
+      <rect x="20" y="0" width="1380" height="95" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+      <text x="35" y="24" fill="#38bdf8" font-size="12" font-weight="700">DATABASE-PER-SERVICE PERSISTENCE LAYER — MySQL 8.0 Engine (:3307)</text>
+      <text x="620" y="24" fill="#94a3b8" font-size="10">InnoDB Engine • ACID Transactions • Row-Level Locking • Zero Cross-Database Foreign Keys</text>
+
+      <!-- Database Cylinder Icons Macro -->
+      <!-- DB 1: Customer -->
+      <g transform="translate(90, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#334155" stroke="#38bdf8" stroke-width="1"/>
+        <text x="20" y="47" fill="#cbd5e1" font-size="8" font-weight="600" text-anchor="middle">Customer DB</text>
+      </g>
+      <!-- DB 2: Product -->
+      <g transform="translate(210, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#334155" stroke="#38bdf8" stroke-width="1"/>
+        <text x="20" y="47" fill="#cbd5e1" font-size="8" font-weight="600" text-anchor="middle">Product DB</text>
+      </g>
+      <!-- DB 3: Inventory -->
+      <g transform="translate(330, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+        <text x="20" y="47" fill="#a7f3d0" font-size="8" font-weight="600" text-anchor="middle">Inventory DB</text>
+      </g>
+      <!-- DB 4: Order -->
+      <g transform="translate(450, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#78350f" stroke="#f59e0b" stroke-width="1"/>
+        <text x="20" y="47" fill="#fde68a" font-size="8" font-weight="600" text-anchor="middle">Order DB</text>
+      </g>
+      <!-- DB 5: Warehouse -->
+      <g transform="translate(570, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#a855f7" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#581c87" stroke="#a855f7" stroke-width="1"/>
+        <text x="20" y="47" fill="#e9d5ff" font-size="8" font-weight="600" text-anchor="middle">Warehouse DB</text>
+      </g>
+      <!-- DB 6: Delivery -->
+      <g transform="translate(690, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#3b82f6" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+        <text x="20" y="47" fill="#bfdbfe" font-size="8" font-weight="600" text-anchor="middle">Delivery DB</text>
+      </g>
+      <!-- DB 7: Tracking -->
+      <g transform="translate(810, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#14b8a6" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#134e4a" stroke="#14b8a6" stroke-width="1"/>
+        <text x="20" y="47" fill="#99f6e4" font-size="8" font-weight="600" text-anchor="middle">Tracking DB</text>
+      </g>
+      <!-- DB 8: Billing -->
+      <g transform="translate(930, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+        <text x="20" y="47" fill="#a7f3d0" font-size="8" font-weight="600" text-anchor="middle">Billing DB</text>
+      </g>
+      <!-- DB 9: Notification -->
+      <g transform="translate(1050, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#f43f5e" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#881337" stroke="#f43f5e" stroke-width="1"/>
+        <text x="20" y="47" fill="#fecdd3" font-size="8" font-weight="600" text-anchor="middle">Notification DB</text>
+      </g>
+      <!-- DB 10: Route -->
+      <g transform="translate(1170, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#6366f1" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+        <text x="20" y="47" fill="#c7d2fe" font-size="8" font-weight="600" text-anchor="middle">Route DB</text>
+      </g>
+      <!-- DB 11: Fleet -->
+      <g transform="translate(1290, 35)">
+        <path d="M0 8 C0 3, 40 3, 40 8 L40 32 C40 37, 0 37, 0 32 Z" fill="#1e293b" stroke="#d946ef" stroke-width="1"/>
+        <ellipse cx="20" cy="8" rx="20" ry="6" fill="#701a75" stroke="#d946ef" stroke-width="1"/>
+        <text x="20" y="47" fill="#f5d0fe" font-size="8" font-weight="600" text-anchor="middle">Fleet DB</text>
+      </g>
+    </g>
+
+    <!-- Connectors: Services to Databases -->
+    <path d="M 135,350 L 135,395" stroke="#64748b" stroke-width="1.2" stroke-dasharray="2"/>
+    <path d="M 365,350 L 365,395" stroke="#64748b" stroke-width="1.2" stroke-dasharray="2"/>
+    <path d="M 600,350 L 600,395" stroke="#64748b" stroke-width="1.2" stroke-dasharray="2"/>
+    <path d="M 830,350 L 830,395" stroke="#64748b" stroke-width="1.2" stroke-dasharray="2"/>
+    <path d="M 1065,350 L 1065,395" stroke="#64748b" stroke-width="1.2" stroke-dasharray="2"/>
+    <path d="M 1290,350 L 1290,395" stroke="#64748b" stroke-width="1.2" stroke-dasharray="2"/>
+
+    <!-- Bottom Architecture Guarantee Bar -->
+    <rect x="20" y="520" width="1380" height="42" rx="8" fill="#0f172a" stroke="#1e293b"/>
+    <text x="710" y="546" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">
+      CHOREOGRAPHY SAGA PATTERN: Independent Deployability • Zero Single Points of Failure • Automatic Compensating Transactions on Rollback
+    </text>
+  </g>
+</svg>
