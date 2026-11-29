@@ -1,0 +1,110 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8090/realms/logiflow
+  cloud:
+    gateway:
+      globalcors:
+        add-to-simple-url-handler-mapping: true
+        cors-configurations:
+          '[/**]':
+            allowedOriginPatterns:
+              - "*"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - PATCH
+              - DELETE
+              - OPTIONS
+            allowedHeaders: "*"
+            exposedHeaders:
+              - "Authorization"
+              - "Link"
+              - "X-Total-Count"
+            allowCredentials: true
+            maxAge: 3600
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Origin Access-Control-Allow-Credentials, RETAIN_FIRST
+      routes:
+        # 1. Product Service Route
+        - id: product-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/products/**
+
+        # 2. Inventory Service Route
+        - id: inventory-service
+          uri: http://localhost:8083
+          predicates:
+            - Path=/api/inventory/**
+
+        # 3. Customer Service Route
+        - id: customer-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/customers/**
+
+        # 4. Order Service Route
+        - id: order-service
+          uri: http://localhost:8084
+          predicates:
+            - Path=/api/orders/**
+
+        # 5. Warehouse Service Route
+        - id: warehouse-service
+          uri: http://localhost:8085
+          predicates:
+            - Path=/api/warehouses/**
+
+        # 6. Delivery Service Route
+        - id: delivery-service
+          uri: http://localhost:8086
+          predicates:
+            - Path=/api/deliveries/**,/api/drivers/**
+
+        # 7. Tracking Service Route
+        - id: tracking-service
+          uri: http://localhost:8087
+          predicates:
+            - Path=/api/tracking/**
+
+        # 8. Billing Service Route
+        - id: billing-service
+          uri: http://localhost:8088
+          predicates:
+            - Path=/api/billing/**
+
+        # 9. Notification Service Route
+        - id: notification-service
+          uri: http://localhost:8089
+          predicates:
+            - Path=/api/notifications/**
+
+        # 10. Route Service Route
+        - id: route-service
+          uri: http://localhost:8091
+          predicates:
+            - Path=/api/routes/**
+
+        # 11. Fleet Service Route
+        - id: fleet-service
+          uri: http://localhost:8092
+          predicates:
+            - Path=/api/fleet/**
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway,metrics
+  endpoint:
+    health:
+      show-details: always
