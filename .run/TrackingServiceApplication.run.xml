@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="TrackingServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="tracking-service" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.logiflow.tracking.TrackingServiceApplication" />
+    <option name="VM_PARAMETERS" value="-Xms64m -Xmx256m" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

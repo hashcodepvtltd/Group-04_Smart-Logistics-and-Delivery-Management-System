@@ -1,0 +1,125 @@
+{
+  "realm": "logiflow",
+  "enabled": true,
+  "displayName": "LogiFlow Smart Logistics",
+  "sslRequired": "external",
+  "registrationAllowed": true,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "roles": {
+    "realm": [
+      {
+        "name": "ADMIN",
+        "description": "LogiFlow System Administrator"
+      },
+      {
+        "name": "OPERATOR",
+        "description": "Logistics Dispatcher & Warehouse Operator"
+      },
+      {
+        "name": "DRIVER",
+        "description": "Fleet Delivery Driver"
+      },
+      {
+        "name": "CUSTOMER",
+        "description": "Standard Customer"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "logiflow-client",
+      "name": "LogiFlow Frontend and Mobile Client",
+      "enabled": true,
+      "publicClient": true,
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "serviceAccountsEnabled": false,
+      "protocol": "openid-connect",
+      "redirectUris": [
+        "http://localhost:*",
+        "http://127.0.0.1:*",
+        "http://10.74.171.112:*",
+        "*"
+      ],
+      "webOrigins": [
+        "*"
+      ],
+      "defaultClientScopes": [
+        "web-origins",
+        "roles",
+        "profile",
+        "email"
+      ]
+    },
+    {
+      "clientId": "logiflow-gateway",
+      "name": "LogiFlow API Gateway Service Account",
+      "enabled": true,
+      "clientAuthenticatorType": "client-secret",
+      "secret": "logiflow-gateway-secret-key-12345",
+      "serviceAccountsEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "standardFlowEnabled": false,
+      "protocol": "openid-connect"
+    }
+  ],
+  "users": [
+    {
+      "username": "admin",
+      "enabled": true,
+      "email": "admin@logiflow.io",
+      "firstName": "System",
+      "lastName": "Admin",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "admin123",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "ADMIN",
+        "OPERATOR"
+      ]
+    },
+    {
+      "username": "dispatcher1",
+      "enabled": true,
+      "email": "dispatcher@logiflow.io",
+      "firstName": "John",
+      "lastName": "Dispatcher",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "operator123",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "OPERATOR"
+      ]
+    },
+    {
+      "username": "customer1",
+      "enabled": true,
+      "email": "customer@logiflow.io",
+      "firstName": "Alice",
+      "lastName": "Customer",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "customer123",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "CUSTOMER"
+      ]
+    }
+  ]
+}
+

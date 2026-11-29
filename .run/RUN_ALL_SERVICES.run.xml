@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="▶ RUN ALL SERVICES" type="CompoundRunConfigurationType">
+    <toRun name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="CustomerServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="ProductServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="InventoryServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="OrderServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="FleetServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="DeliveryServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="RouteServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="TrackingServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <toRun name="NotificationServiceApplication" type="SpringBootApplicationConfigurationType" />
+    <method v="2" />
+  </configuration>
+</component>
